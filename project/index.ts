@@ -110,7 +110,7 @@ async function main(): Promise<void> {
   console.log("fromDate (raw string):", b.fromDate);
   console.log(
     "fromDate (as Date -> local YYYY-MM-DD):",
-    formatLocalYearMonthDate(from),
+    formatLocalYearMonthDate(from)
   );
   console.log("from.getDate() (day of month):", from.getDate());
   console.log("from.getTime() (ms since epoch):", from.getTime());
@@ -118,7 +118,7 @@ async function main(): Promise<void> {
   console.log("toDate (raw string):", b.toDate);
   console.log(
     "toDate (as Date -> local YYYY-MM-DD):",
-    formatLocalYearMonthDate(to),
+    formatLocalYearMonthDate(to)
   );
   console.log("to.getDate() (day of month):", to.getDate());
   console.log("to.getTime() (ms since epoch):", to.getTime());
